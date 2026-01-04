@@ -1,0 +1,2 @@
+# OfbizLabelsInternationalizaton
+Ofbiz Labels Internationalizaton
