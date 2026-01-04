@@ -1,0 +1,1 @@
+python3 /home/ofb/sigma/integration/Internationalization/python3/excel_to_xml.py --infile=/home/ofb/sigma/integration/Internationalization/xlsx/EcommerceTranslates.xlsx --outfile=/home/ofb/sigma/Sigma17/sigma/ecommerce/config/EcommerceTranslates.xml --debug=$1
